@@ -13,5 +13,6 @@
 
 ### 群友提供的样例
 > 以下将群里下的包解压后的目录称为`PyQt5_from_folder`
-1. 将`PyQt5_from_folder\Qt5\bin`里的 `libEGL.dll` `libGLESv2.dll` `d3dcompiler_47.dll`  复制到 `site-packages\PyQt5\Qt5\bin`
+1. 将`PyQt5_from_folder\Qt5\bin`里的 `libEGL.dll` `libGLESv2.dll` `d3dcompiler_47.dll`  复制到 `site-packages\PyQt5\Qt5\bin`  
+
 ![26d8cdbd1962f2458906a31574ecdd0c](https://github.com/user-attachments/assets/036b079e-9060-414c-a808-d3093ee69038)
